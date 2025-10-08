@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "81740713696",
+    "project_id": "salarypal-b6d44",
+    "storage_bucket": "salarypal-b6d44.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:81740713696:android:3ff32524c721949effca85",
+        "android_client_info": {
+          "package_name": "com.alotoday.salarypal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5itfmkxg8T7c5jqVGu2D-_gT7JmO9trs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
